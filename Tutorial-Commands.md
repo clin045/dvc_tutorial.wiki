@@ -5,7 +5,7 @@ dvc add src_data
 dvc run -f sphere_maker.dvc \
     -d simple_ttest.ipynb \
     -d ./tutorial_coords.csv \
-    -o ./data/spheres
+    -o ./data/spheres \
     jupyter nbconvert sphere_maker.ipynb --execute --inplace --clear-output --ExecutePreprocessor.timeout=None
 ```
 ```
