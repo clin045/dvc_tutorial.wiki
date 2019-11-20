@@ -1,1 +1,1 @@
-Welcome to the dvc_tutorial wiki!
+[Look here!](https://github.com/clin045/dvc_tutorial/wiki/Tutorial-Commands)
